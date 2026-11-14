@@ -1,0 +1,3 @@
+set,image_1,image_2,keypoints_1,keypoints_2,descriptor_dimensions,knn_pairs,good_matches,homography_inliers
+A,01_building_front.png,02_building_angle.png,3948,6640,128,3948,256,165
+B,01_bookshelf_front.png,02_bookshelf_angled.png,12123,10818,128,12123,1064,478
