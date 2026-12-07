@@ -1,0 +1,47 @@
+{
+  "dataset": "Middlebury rectified stereo pair",
+  "original_image_size": [
+    2880,
+    1988
+  ],
+  "processed_image_size": [
+    1200,
+    828
+  ],
+  "baseline_mm": 176.252,
+  "focal_length_px_processed": 1733.8420833333332,
+  "doffs_px_processed": 87.10791666666667,
+  "candidate_ratio_matches": 1132,
+  "fundamental_inliers": 1076,
+  "mean_epipolar_point_to_line_error_px": 0.19406247423506953,
+  "estimated_F": [
+    [
+      7.387454468737655e-08,
+      -4.586925599287032e-06,
+      -0.03366840487732037
+    ],
+    [
+      -1.1531153021659593e-05,
+      2.9858547150600043e-05,
+      7.353592784163465
+    ],
+    [
+      0.034900789755845193,
+      -7.368547658881109,
+      0.9999999999999999
+    ]
+  ],
+  "valid_disparity_pixels": 783958,
+  "valid_disparity_percent": 78.90076489533011,
+  "disparity_5th_95th_px": [
+    17.75,
+    80.125
+  ],
+  "point_cloud_points_exported": 20000,
+  "reconstructed_depth_5th_95th_mm": [
+    1872.8465202669674,
+    2905.6947885718037
+  ],
+  "rectification": "Already rectified Middlebury dataset; scanline visualization generated",
+  "depth_formula": "Z = focal_length_px * baseline_mm / (disparity_px + doffs_px)"
+}
