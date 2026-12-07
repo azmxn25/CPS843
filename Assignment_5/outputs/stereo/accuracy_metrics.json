@@ -1,0 +1,19 @@
+{
+  "dataset": "Middlebury Adirondack-perfect (left-view GT disp0.pfm)",
+  "processed_resolution_wh": [
+    1200,
+    828
+  ],
+  "evaluated_common_valid_pixels": 779363,
+  "ground_truth_valid_pixels": 987702,
+  "coverage_of_gt_valid_percent": 78.9066945293216,
+  "disparity_mae_px": 2.5048327043724443,
+  "disparity_rmse_px": 9.929704845654221,
+  "bad_1px_percent": 14.821078239536648,
+  "bad_2px_percent": 9.220735395444741,
+  "bad_4px_percent": 6.788749273445108,
+  "depth_mae_mm": 42.75280364087396,
+  "depth_rmse_mm": 164.5080460156366,
+  "depth_bias_mm": -23.764765426404804,
+  "notes": "Errors are measured on pixels valid in both estimated and GT disparities; GT disparity was scaled to processed resolution. These are benchmark-based errors, not physical tape-measure validation."
+}
